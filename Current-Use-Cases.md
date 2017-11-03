@@ -16,5 +16,8 @@ These are the way the Perseus Catalog and the Cite Collections app are being use
 
 # Perseus Editors
 * Lisa and other Perseus editors use  http://catalog.perseus.org/cite-collections/forms to "bump" URNs for new editions.
+* Use CiteCollection tables to redirect URNs for incorrect or duplication versions of texts
+* Correct textgroup, author and work names that have typos or other errors
+* Use to change the canonical ID for an author or associate alternate IDs for related works 
 
 # Other Perseids
