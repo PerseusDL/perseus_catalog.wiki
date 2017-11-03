@@ -1,7 +1,6 @@
 These are the way the Perseus Catalog and the Cite Collections app are being used now.
 
 # General Researchers and Scholars
-* Browsing Catalog App?
 * Search the catalog to find an online edition of a known author
 * Search the catalog to find a online translation of a known author
 * Search the catalog to see if there is a digital edition available in Perseus or OGL
